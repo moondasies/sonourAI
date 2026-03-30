@@ -1,4 +1,4 @@
-# Sonar AI — AI Medical Appointment Assistant
+# Sonour AI — AI Medical Appointment Assistant
 
 An AI-powered hospital appointment assistant simulation that performs intelligent patient triage, routes to appropriate departments, and books appointments automatically.
 
