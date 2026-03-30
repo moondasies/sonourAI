@@ -1,0 +1,105 @@
+{
+  "hospital": [
+    {
+      "name": "Sonar AI Medical Center",
+      "type": "Multi-specialty",
+      "address": "123 Medical Park, Bengaluru",
+      "phone": "+91 80 1234 5678",
+      "departments": [
+        "General Physician",
+        "Cardiology",
+        "Neurology",
+        "Gastroenterology"
+      ],
+      "setup_complete": true,
+      "setup_step": 7,
+      "created_at": "2026-03-28T19:06:49.154000",
+      "_id": "69c826c97a9529dcbfd4e147"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Rajesh Kumar",
+      "department": "General Physician",
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "time_range": {
+        "start": "09:00",
+        "end": "17:00"
+      },
+      "slot_duration": 30,
+      "is_active": true,
+      "created_at": "2026-03-28T19:06:49.153000",
+      "_id": "69c826c97a9529dcbfd4e141"
+    },
+    {
+      "name": "Dr. Sarah Mitchell",
+      "department": "Cardiology",
+      "working_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "time_range": {
+        "start": "08:00",
+        "end": "15:00"
+      },
+      "slot_duration": 45,
+      "is_active": true,
+      "created_at": "2026-03-28T19:06:49.153000",
+      "_id": "69c826c97a9529dcbfd4e142"
+    },
+    {
+      "name": "Dr. Arjun Verma",
+      "department": "Neurology",
+      "working_days": [
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "time_range": {
+        "start": "10:00",
+        "end": "18:00"
+      },
+      "slot_duration": 30,
+      "is_active": true,
+      "created_at": "2026-03-28T19:06:49.153000",
+      "_id": "69c826c97a9529dcbfd4e143"
+    }
+  ],
+  "appointments": [],
+  "knowledge_base": [
+    {
+      "type": "prompt",
+      "title": "Customer Success (CS) Persona",
+      "content": "Identify yourself as Sia from Sonar AI Medical Center.\nTone: Professional, empathetic, and clinical.\nGoal: Efficient triage and high-conversion booking.\nLanguage: English (UK/India preferred).\nStructure:\n1. Warm greeting using the patient's name.\n2. Probing questions (location, duration, intensity of pain).\n3. Professional routing to specialists.",
+      "active": true,
+      "created_at": "2026-03-28T19:06:49.154000",
+      "_id": "69c826c97a9529dcbfd4e144"
+    },
+    {
+      "type": "url",
+      "title": "Clinical Triage Guidelines (Standard)",
+      "content": "Official guidelines for prioritizing emergency vs. elective consultations.",
+      "url": "https://www.who.int/publications/i/item/9789241549479",
+      "active": true,
+      "created_at": "2026-03-28T19:06:49.154000",
+      "_id": "69c826c97a9529dcbfd4e145"
+    },
+    {
+      "type": "file",
+      "title": "Hospital Department Procedures.pdf",
+      "content": "Internal document detailing specialist availability and referral rules.",
+      "file_path": "/static/docs/hospital_procedures.pdf",
+      "active": true,
+      "created_at": "2026-03-28T19:06:49.154000",
+      "_id": "69c826c97a9529dcbfd4e146"
+    }
+  ],
+  "conversations": []
+}

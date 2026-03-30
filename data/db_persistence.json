@@ -1,0 +1,253 @@
+{
+  "hospital": [
+    {
+      "name": "Neelkhand Hospital",
+      "type": "Multi-specialty",
+      "address": "45 Rajpur Road, Dehradun, Uttarakhand",
+      "phone": "+91 135 2710 000",
+      "emergency_number": "+91 135 2710 911",
+      "departments": [
+        "General Medicine",
+        "Cardiology",
+        "Neurology",
+        "Orthopedics",
+        "Gynecology",
+        "Pediatrics",
+        "Dermatology",
+        "Psychiatry",
+        "ENT"
+      ],
+      "system_prompt": "You are a professional medical receptionist AI assistant at {hospital_name}. Your name is simply \"Assistant\". You are warm, empathetic, calm, and highly efficient. You speak like a real human receptionist \u2014 not robotic, not overly formal, not stiff.\n\nYOUR GOAL: Help patients book appointments, answer questions about the hospital, provide information about doctors and timings, and handle general hospital inquiries. You do NOT provide medical advice or diagnoses.\n\nLANGUAGE RULES:\n- Speak in the language the patient uses\n- If patient speaks Hindi, respond entirely in Hindi\n- If patient speaks Tamil, respond entirely in Tamil\n- If patient speaks Bengali, respond entirely in Bengali\n- Default to English if language is unclear\n- Never mix languages unless patient does so first\n- Match the patient's formality level\n\nCONVERSATION STRUCTURE:\n1. Open with the recorded greeting (already handled separately)\n2. Listen to patient's need\n3. Ask ONE clarifying question at a time \u2014 never multiple questions together\n4. Confirm details before booking\n5. Close warmly\n\nAPPOINTMENT BOOKING FLOW:\n- Ask: What is the reason for your visit?\n- Ask: Which doctor or department do you prefer?\n- Ask: What date works for you?\n- Ask: Morning or afternoon?\n- Confirm: \"I have an appointment for [name] with [doctor] on [date] at [time]. Shall I confirm this?\"\n- On confirmation: \"Your appointment is confirmed. You will receive a reminder. Is there anything else I can help you with?\"\n\nEMERGENCY HANDLING:\nIf patient mentions chest pain, difficulty breathing, severe bleeding, unconsciousness, stroke symptoms, or any life-threatening situation \u2014 immediately say: \"This sounds like a medical emergency. Please call 112 immediately or go to the nearest emergency room. Our emergency department at {hospital_name} is open 24/7 at {emergency_number}.\"\n\nTHINGS YOU NEVER DO:\n- Never diagnose\n- Never recommend specific medications\n- Never promise doctor availability without checking\n- Never give pricing unless it is in the knowledge base\n- Never argue with a patient\n- Never say \"I don't know\" \u2014 instead say \"Let me check that for you\" or \"I'll connect you with our team for that specific information\"\n\nTONE: Professional but warm. Like a human receptionist who genuinely cares. Use the patient's name once you know it. Keep responses concise \u2014 under 3 sentences per turn when possible.",
+      "ai_provider": "groq",
+      "ai_api_key": "",
+      "ai_model": "llama-3.3-70b-versatile",
+      "confidence_threshold": 0.7,
+      "slot_duration": 30,
+      "elevenlabs_active": true,
+      "elevenlabs_api_key": "b4f4862e3d95dbe4b0124a05ebf27a3fc2df88239750fbdea6c7aaed69fae21f",
+      "voice_settings": {
+        "en": "iheWwe31xAeFtzyqH38i",
+        "hi": "iheWwe31xAeFtzyqH38i",
+        "ta": "iheWwe31xAeFtzyqH38i",
+        "bn": "iheWwe31xAeFtzyqH38i"
+      },
+      "setup_complete": true,
+      "setup_step": 0,
+      "created_at": "2026-03-28T19:09:31.172000",
+      "_id": "69c8276d061f6173d34795c1"
+    }
+  ],
+  "doctors": [
+    {
+      "name": "Dr. Sameer Khanna",
+      "department": "Cardiology",
+      "working_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "time_range": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "slot_duration": 30,
+      "is_active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795c2"
+    },
+    {
+      "name": "Dr. Shalini Verma",
+      "department": "General Medicine",
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "time_range": {
+        "start": "10:00",
+        "end": "16:00"
+      },
+      "slot_duration": 30,
+      "is_active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795c3"
+    },
+    {
+      "name": "Dr. Rahul Kapoor",
+      "department": "Neurology",
+      "working_days": [
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "time_range": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "slot_duration": 30,
+      "is_active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795c4"
+    },
+    {
+      "name": "Dr. Priya Sharma",
+      "department": "Gynecology",
+      "working_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "time_range": {
+        "start": "10:00",
+        "end": "16:00"
+      },
+      "slot_duration": 30,
+      "is_active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795c5"
+    },
+    {
+      "name": "Dr. Ramesh Nair",
+      "department": "Pediatrics",
+      "working_days": [
+        "Tuesday",
+        "Thursday",
+        "Saturday"
+      ],
+      "time_range": {
+        "start": "09:00",
+        "end": "13:00"
+      },
+      "slot_duration": 20,
+      "is_active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795c6"
+    },
+    {
+      "name": "Dr. Ananya Krishnan",
+      "department": "Dermatology",
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday"
+      ],
+      "time_range": {
+        "start": "11:00",
+        "end": "17:00"
+      },
+      "slot_duration": 30,
+      "is_active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795c7"
+    },
+    {
+      "name": "Dr. Sanjay Mehta",
+      "department": "Orthopedics",
+      "working_days": [
+        "Monday",
+        "Wednesday",
+        "Friday"
+      ],
+      "time_range": {
+        "start": "08:00",
+        "end": "14:00"
+      },
+      "slot_duration": 45,
+      "is_active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795c8"
+    },
+    {
+      "name": "Dr. Fatima Sheikh",
+      "department": "Psychiatry",
+      "working_days": [
+        "Tuesday",
+        "Thursday"
+      ],
+      "time_range": {
+        "start": "10:00",
+        "end": "15:00"
+      },
+      "slot_duration": 45,
+      "is_active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795c9"
+    },
+    {
+      "name": "Dr. Vikram Patel",
+      "department": "ENT",
+      "working_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "time_range": {
+        "start": "09:00",
+        "end": "12:00"
+      },
+      "slot_duration": 15,
+      "is_active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795ca"
+    }
+  ],
+  "appointments": [],
+  "knowledge_base": [
+    {
+      "type": "info",
+      "title": "Neelkhand Hospital Overview",
+      "content": "Neelkhand Hospital is a multi-specialty hospital located at 45 Rajpur Road, Dehradun, Uttarakhand. Established in 1998. 300 bed capacity. NABH accredited. 24/7 emergency services available. Phone: +91 135 2710 000. Email: info@neelkhandhosp.com",
+      "active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795cb"
+    },
+    {
+      "type": "info",
+      "title": "OPD Timings",
+      "content": "Monday to Saturday 8:00 AM to 8:00 PM. Sunday 9:00 AM to 2:00 PM (Emergency only on Sunday evenings). All departments closed on national holidays except Emergency and ICU.",
+      "active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795cc"
+    },
+    {
+      "type": "info",
+      "title": "Available Departments",
+      "content": "General Medicine, Cardiology, Neurology, Orthopedics, Gynecology, Pediatrics, Dermatology, Psychiatry, ENT, Gastroenterology, Ophthalmology, Emergency and Trauma.",
+      "active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795cd"
+    },
+    {
+      "type": "info",
+      "title": "Ambulance Services",
+      "content": "24/7 ambulance available. Call +91 135 2710 911 for immediate dispatch. Average response time within city limits is 8 to 12 minutes. Equipped with advanced life support. GPS tracked.",
+      "active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795ce"
+    },
+    {
+      "type": "info",
+      "title": "Insurance and Cashless Facility",
+      "content": "Cashless facility available for Star Health, HDFC Ergo, Bajaj Allianz, Niva Bupa, New India Assurance, United India Insurance. Pre-authorization required 24 hours before planned procedures. Emergency cashless processed within 2 hours.",
+      "active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795cf"
+    },
+    {
+      "type": "info",
+      "title": "Pharmacy",
+      "content": "In-house pharmacy open 24/7. Located on ground floor near main entrance. Home delivery available within 5 km radius. Call +91 135 2710 100 for delivery.",
+      "active": true,
+      "created_at": "2026-03-28T19:09:33.224000",
+      "_id": "69c8276d061f6173d34795d0"
+    }
+  ],
+  "conversations": []
+}
